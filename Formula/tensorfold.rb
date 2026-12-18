@@ -1,8 +1,8 @@
 class Tensorfold < Formula
   desc "Native TensorFold inference server for Apple Silicon"
   homepage "https://github.com/ashhart/TensorFold"
-  url "https://github.com/ashhart/TensorFold/releases/download/v1.4.5/tensorfold-1.4.5-macos-arm64.tar.gz"
-  sha256 "d487f00745bde168e956abc9c5aa225f16f55ddd39b3e9da10e81eeaa97d4465"
+  url "https://github.com/ashhart/TensorFold/releases/download/v1.4.6/tensorfold-1.4.6-macos-arm64.tar.gz"
+  sha256 "ca5fa6a829805e2936f7be5ba3a298c988d4a786135cc6867192cb7f2fc2fc6e"
   license "Apache-2.0"
 
   depends_on "cmake" => :build
@@ -28,6 +28,7 @@ class Tensorfold < Formula
     end
     bin.install_symlink libexec/"bin/tensorfold-native" => "tensorfold-native"
     bin.install_symlink libexec/"bin/tensorfold-native" => "tensorfold"
+    bin.install_symlink libexec/"bin/tensorfold-dsv41" => "tensorfold-dsv41" if (libexec/"bin/tensorfold-dsv41").exist?
   end
 
   def caveats
