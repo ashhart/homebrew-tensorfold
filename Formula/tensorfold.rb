@@ -1,8 +1,8 @@
 class Tensorfold < Formula
   desc "Native TensorFold inference server for Apple Silicon"
   homepage "https://github.com/ashhart/TensorFold"
-  url "https://github.com/ashhart/TensorFold/releases/download/v1.5.1/tensorfold-1.5.1-macos-arm64.tar.gz"
-  sha256 "c7710347efaf52080e8004439c17abb86a630a7441cf9e3801a6f69bedec5a5f"
+  url "https://github.com/ashhart/TensorFold/releases/download/v1.5.2/tensorfold-1.5.2-macos-arm64.tar.gz"
+  sha256 "de39d8ab2b93ca8b478a347bfd4dbc50ab5ba9165cdb30a8c4b175ac575c9daf"
   license "Apache-2.0"
 
   depends_on "cmake" => :build
